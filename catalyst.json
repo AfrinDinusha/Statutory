@@ -1,0 +1,40 @@
+{
+  "functions": {
+    "targets": [
+      "satatutory_function",
+      "actdescriptions_function",
+      "scoring_function",
+      "recordcategory_function",
+      "uniqueid_function",
+      "clientdetails_function",
+      "compliance_function",
+      "states_function",
+      "unique_function",
+      "regulations_function",
+      "company_function",
+      "authorized_portal_function",
+      "sitemanagement_function",
+      "assessment_function",
+      "form12_function",
+      "form15i_function",
+      "form15ii_function",
+      "form25_function",
+      "calenderbulk_function",
+      "actsbulk_function",
+      "regulationsbulk_function",
+      "checklist_function",
+      "statutorymaster_function",
+      "certificate_function",
+      "calenderpdfmaster",
+      "statutorymasterfactory_function",
+      "factory_function",
+      "checklistbulk_function"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "app",
+    "plugin": "zcatalyst-cli-plugin-react"
+  }
+}

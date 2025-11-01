@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "project": 1,
+    "env": 1
+  },
+  "actives": {
+    "project": 1,
+    "env": 1
+  },
+  "projects": [
+    {
+      "idx": 1,
+      "id": "28341000000013001",
+      "name": "Statutory",
+      "domain": {
+        "id": "10103656485",
+        "name": "statutory-892895981.development"
+      },
+      "timezone": "Asia/Kolkata",
+      "env": [
+        {
+          "idx": 1,
+          "id": "892895981",
+          "name": "Development",
+          "type": 3
+        }
+      ]
+    }
+  ]
+}
